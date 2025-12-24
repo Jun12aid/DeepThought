@@ -1,0 +1,69 @@
+{
+  "identity": {
+    "companyName": "Notion",
+    "website": "https://www.notion.so",
+    "tagline": "Build custom agents, search across all your apps, and automate busywork. The AI workspace where teams get more done, faster."
+  },
+  "businessSummary": {
+    "whatTheyDo": "NotionNotion AIBuild, write, automateAgentsNewHandles manual tasksEnterprise SearchFind answers instantlyAI Meeting NotesPerfectly written by AIDocsSimple & powerfulKnowledge BaseCentralize your knowledgeProjectsManage any projectSitesPublish anything, fast AI use casesNewSee what Notion AI can doBr...",
+    "primaryOfferings": [],
+    "targetCustomers": [
+      "startup",
+      "enterprise",
+      "business",
+      "team"
+    ]
+  },
+  "evidence": {
+    "pagesDetected": [
+      "https://www.notion.so"
+    ],
+    "signals": [
+      "Customer mentions",
+      "Case studies",
+      "Certifications/Awards"
+    ],
+    "socialLinks": {
+      "youtube": "https://www.youtube.com/channel/UCoSvlWS5XcwaSzIcbuJ-Ysg",
+      "instagram": "https://www.instagram.com/notionhq/",
+      "twitter": "https://twitter.com/NotionHQ",
+      "linkedin": "https://www.linkedin.com/company/notionhq/"
+    }
+  },
+  "contact": {
+    "emails": [],
+    "phones": [
+      "86479965977121",
+      "016808647741",
+      "68843656299",
+      "3946002470"
+    ],
+    "address": null,
+    "contactPage": null
+  },
+  "hiring": {
+    "careersPage": null
+  },
+  "metadata": {
+    "timestamp": "2025-12-24T10:28:20.648Z",
+    "pagesVisited": [
+      "https://www.notion.so",
+      "https://www.notion.so/product",
+      "https://www.notion.so/product/ai",
+      "https://www.notion.so/product/ai/use-cases",
+      "https://www.notion.so/product/enterprise-search",
+      "https://www.notion.so/product/ai-meeting-notes",
+      "https://www.notion.so/product/docs",
+      "https://www.notion.so/product/wikis",
+      "https://www.notion.so/product/projects",
+      "https://www.notion.so/product/sites",
+      "https://www.notion.so/product/mail",
+      "https://www.notion.so/product/calendar",
+      "https://www.notion.so/pricing",
+      "https://www.notion.so/product/notion-for-product-development",
+      "https://www.notion.so/product/notion-for-design"
+    ],
+    "errors": [],
+    "notes": []
+  }
+}
